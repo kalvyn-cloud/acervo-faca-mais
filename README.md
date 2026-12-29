@@ -13,6 +13,13 @@ Você pode ler o arquivo, copiar o conteúdo e colar na conversa com a IA. Não 
 | Skill | Para que serve |
 |---|---|
 | [calibrador-de-ia](skills/calibrador-de-ia/SKILL.md) | Ajustar as instruções permanentes de outra IA para que ela responda do jeito que você espera. |
+| [escrita-de-prompts-e-skills](skills/escrita-de-prompts-e-skills/SKILL.md) | Escrever, revisar e testar instruções para IA: prompts, GPTs, Gems e skills. |
+| [escrita-clara-e-precisa](skills/escrita-clara-e-precisa/SKILL.md) | Escrever e revisar textos profissionais com clareza e sem vícios de IA. |
+| [tk-escrita-e-revisao-de-textos](skills/tk-escrita-e-revisao-de-textos/SKILL.md) | Achar e corrigir marcas de IA em qualquer texto (versão em teste). |
+| [elaboracao-de-contexto-mestre](skills/elaboracao-de-contexto-mestre/SKILL.md) | Entrevistar você para montar a base de conhecimento que suas IAs vão usar. |
+| [decisao-sob-incerteza](skills/decisao-sob-incerteza/SKILL.md) | Fazer a IA agir com cuidado quando não domina o assunto ou falta informação. |
+| [verificacao-de-evidencias](skills/verificacao-de-evidencias/SKILL.md) | Conferir afirmações, referências e recomendações feitas por IA. |
+| [geracao-de-ideias-de-conteudo](skills/geracao-de-ideias-de-conteudo/SKILL.md) | Gerar ideias de posts para redes sociais com gancho e fonte. |
 
 Outras skills serão adicionadas aos poucos, depois de revisadas.
 
