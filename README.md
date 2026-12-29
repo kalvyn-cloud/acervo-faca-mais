@@ -21,6 +21,19 @@ Você pode ler o arquivo, copiar o conteúdo e colar na conversa com a IA. Não 
 | [verificacao-de-evidencias](skills/verificacao-de-evidencias/SKILL.md) | Conferir afirmações, referências e recomendações feitas por IA. |
 | [geracao-de-ideias-de-conteudo](skills/geracao-de-ideias-de-conteudo/SKILL.md) | Gerar ideias de posts para redes sociais com gancho e fonte. |
 
+### Skills clínicas e de ABA
+
+Estas skills ajudam profissionais em tarefas clínicas e de Análise do Comportamento Aplicada (ABA). Elas apoiam o trabalho e não substituem a avaliação nem o julgamento do profissional responsável.
+
+| Skill | Para que serve |
+|---|---|
+| [otavio-10](skills/otavio-10/SKILL.md) | Escrever e revisar objetivos de ensino e de mudança comportamental para PIC, PEI e PDI. |
+| [escrita-de-historias-sociais](skills/escrita-de-historias-sociais/SKILL.md) | Criar, adaptar e revisar histórias e narrativas sociais para pessoas autistas. |
+| [figuras-comunicacao-alternativa](skills/figuras-comunicacao-alternativa/SKILL.md) | Criar e revisar figuras de Comunicação Aumentativa e Alternativa (CAA) e outros suportes visuais. |
+| [escrita-de-relatorios-clinicos](skills/escrita-de-relatorios-clinicos/SKILL.md) | Escrever e revisar minutas de relatórios de evolução clínica e acompanhamento em Psicologia e ABA. |
+| [protocolo-de-condutas-individualizado](skills/protocolo-de-condutas-individualizado/SKILL.md) | Organizar protocolos individualizados de condutas e suporte comportamental a partir de decisões já validadas pelo profissional. |
+| [registro-de-supervisao-aba](skills/registro-de-supervisao-aba/SKILL.md) | Organizar anotações, áudios e transcrições de uma supervisão em uma nota fiel. |
+
 Outras skills serão adicionadas aos poucos, depois de revisadas.
 
 ## Como usar uma skill
